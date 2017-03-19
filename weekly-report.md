@@ -3,4 +3,4 @@ in this week
 we try to devide the work so we come up that <br/>
 creating the diagram - toth, ly <br/>
 check the diagram, add if needed - ly <br/>
-we have commit version0.9 of both class diagram and activity diagram in github branch
+we have commit version0.9 of both class diagram and sequence diagram in github branch
