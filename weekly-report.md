@@ -1,5 +1,6 @@
+### 12.03.17 - 19.03.17 <br/>
 in this week 
-we try to devide the work so we come up that
-creating the diagram - toth, ly
-check the diagram - ly
+we try to devide the work so we come up that <br/>
+creating the diagram - toth, ly <br/>
+check the diagram, add if needed - ly <br/>
 we have commit version0.9 of both class diagram and activity diagram in github branch
