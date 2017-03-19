@@ -1,5 +1,7 @@
-in this week 
-our group has start to have a meeting to talk about the project
+12.03.17 - 19.03.17
+in this week our group has started to have a meeting to talk about the project.
 we try to come up with each backlog in the project manager 
 
-meeting = backlog--->doing
+- 1st meeting = backlog ---> completed
+- make activity diagram = backlog ---> doing
+- make class diagram = backlog ---> doing
