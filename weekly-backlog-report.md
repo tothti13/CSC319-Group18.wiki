@@ -7,3 +7,4 @@ we try to come up with each backlog in the project manager
 * make class diagram = backlog ---> doing
 ![](https://github.com/tothti13/CSC319-Group18/blob/master/Screenshot%20(10).png)
 
+![](https://github.com/tothti13/CSC319-Group18/blob/master/Screenshot%20(12).png)
