@@ -4,3 +4,6 @@ we try to devide the work so we come up that <br/>
 creating the diagram - toth, ly <br/>
 check the diagram, add if needed - ly <br/>
 we have commit version0.9 of both class diagram and sequence diagram in github branch
+
+### 20.03.17 - 26.03.17 <br/>
+in this we work on remaining work which is usecase diagram. - ly 
