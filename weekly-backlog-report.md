@@ -8,3 +8,6 @@ we try to come up with each backlog in the project manager
 ![](https://github.com/tothti13/CSC319-Group18/blob/master/Screenshot%20(10).png)
 
 ![](https://github.com/tothti13/CSC319-Group18/blob/master/Screenshot%20(12).png)
+
+### 20.03.17 - 26.03.17 <br/>
+make use case diagram = backlog ---> doing
