@@ -10,4 +10,8 @@ we try to come up with each backlog in the project manager
 ![](https://github.com/tothti13/CSC319-Group18/blob/master/Screenshot%20(12).png)
 
 ### 20.03.17 - 26.03.17 <br/>
-make use case diagram = backlog ---> doing
+* make use case diagram = backlog ---> doing
+
+### 27.03.17 - 02.04.17 <br/>
+* make use case diagram = doing
+* 1st group meeting with CSC105 = presenting project1 assignment,exchanging contacts, adding to git project = backlog --> done
