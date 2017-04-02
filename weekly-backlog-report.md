@@ -13,5 +13,4 @@ we try to come up with each backlog in the project manager
 * make use case diagram = backlog ---> doing
 
 ### 27.03.17 - 02.04.17 <br/>
-* make use case diagram = doing
 * 1st group meeting with CSC105 = backlog --> done
