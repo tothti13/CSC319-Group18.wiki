@@ -10,3 +10,5 @@ in this we work on remaining work which is usecase diagram. - ly
 
 ### 27.03.17 - 02.04.17 <br/>
 we met our group from CSC105 and explained them our design for the project1, also we exchanged contact datas and added them as contributers to our git project. - toth, ly
+
+### 03.04.17 - 09.04.17 <br/our csc105 students start to make a branch for each class and start coding - Toth, Aew
