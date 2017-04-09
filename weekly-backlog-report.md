@@ -14,3 +14,8 @@ we try to come up with each backlog in the project manager
 
 ### 27.03.17 - 02.04.17 <br/>
 * 1st group meeting with CSC105 = backlog --> done
+
+### 03.04.17 - 09.04.17 <br/>
+* make HashTable class = backlog --> doing
+* make MovieReviewMain class = backlog --> doing
+* make WordEntry class = backlog --> doing
