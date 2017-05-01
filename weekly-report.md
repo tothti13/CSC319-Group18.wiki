@@ -16,5 +16,14 @@ our csc105 students start to make a branch for each class and start coding - Tot
 
 ### 10.04.17 - 16.04.17 <br/>
 start to fix wordEntry class - Aiew
+
 ### 17.04.17 - 23.04.17 <br/>
 start on main class - Aiew
+
+### 24.04.17 - 30.04.17 <br/>
+fix main class - Aiew
+start on hashTable class = Aiew
+
+### 01.05.17 - 02.05.17 <br/>
+fix all error - Aiew
+check and try to fix all leaks - Aiew,Toth
