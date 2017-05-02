@@ -19,3 +19,9 @@ we try to come up with each backlog in the project manager
 * make HashTable class = backlog --> doing
 * make MovieReviewMain class = backlog --> doing
 * make WordEntry class = backlog --> doing
+
+### 02.05.17 <br/>
+* make HashTable class = doing --> done
+* make MovieReviewMain class = doing --> done
+* make WordEntry class = doing --> done
+*review the work = backlog --> doing --> done
